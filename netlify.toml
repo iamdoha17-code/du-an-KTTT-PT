@@ -1,0 +1,6 @@
+# Static landing page: no framework, no package manager, no dependencies.
+# The page lives in "index (21).html", but Netlify serves index.html at "/",
+# so the build copies it into the publish folder as index.html.
+[build]
+  command = 'mkdir -p dist && cp "index (21).html" dist/index.html'
+  publish = "dist"
